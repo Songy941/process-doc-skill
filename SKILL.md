@@ -67,16 +67,16 @@ Deliver as a `.md` file. First session: full file with project header + entry. S
 ## Example entry
 
 ```markdown
-## 2026-05-08 — Concept: Architecture & Content Strategy
+## 2026-03-12 — Concept: Core Flow and Onboarding Model
 
-### The Pivot from Live AI to Daily Baking
-The original model generated content per user, per session — expensive and slow. We shifted to a single high-quality global pool generated once a day. Because Dump isn't a news app, real-time generation isn't needed, and this turned AI from a per-user cost into a flat daily expense.
+### Dropping the Multi-Step Wizard
+We started with a four-screen onboarding flow — account setup, preferences, a tutorial, and a dashboard intro. It felt thorough but created too much friction before the user saw any value. We cut it to a single screen: one input, one action, straight to the core experience. The reasoning was that onboarding should earn each step; right now there aren't enough features to justify asking four questions upfront.
 
-### Raw Wikipedia as a Feature, Not a Gap
-We debated whether Gemini should rewrite every fact for a consistent voice. The dry, academic tone of raw Wikipedia actually works better for certain card types — reading about a "Dancing Plague" in serious prose is funnier than a polished summary. We kept AI rewriting optional, not default, which also cut costs and made the feed feel more like found content.
+### The Feed Became the Product
+We'd been treating the main feed as a secondary screen — something you'd reach after configuring your settings. Once we stripped onboarding back, the feed became the first thing users see. That forced us to make it useful on day one with zero configuration, which changed how we thought about defaults. Good defaults are now a product decision, not a UX polish task.
 
-### The Unified Bucket
-We'd been treating Weather and Language cards as specialized systems with their own pipelines. We collapsed everything — weather facts, vocab cards, AI snippets — into a single Bucket format with metadata tags. The app just requests a tagged set; adding new content types in future requires no schema changes.
+### One Content Type First
+We considered supporting three content formats at launch — text, links, and media cards. We dropped links and media for now. Not because they're unimportant, but because supporting three formats before validating the core loop would split the design and engineering effort before we know what users actually want. We'll add formats once text is working well.
 
-Still open: probability weighting logic isn't defined yet — need to figure out singleton vs. multiplier rules before the feed pipeline can be built.
+Still open: default sort order hasn't been decided — chronological feels safe but may not surface the most relevant content for new users.
 ```
